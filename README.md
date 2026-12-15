@@ -35,6 +35,7 @@ More learning areas and terms will be added. Planned: all Junior School learning
 
 ## What each resource contains
 
+- **Learning outcomes:** every lesson has three specific learning outcomes: (a) knowledge, (b) skill and (c) attitude.
 - **Scheme of work:** school and teacher details, the term calendar, a summary of the term, and every lesson with its strand, sub-strand, specific learning outcomes, key inquiry question(s), learning experiences, learning resources, assessment methods and a reflection column.
 - **Lesson plans:** one page per lesson, matching the scheme of work, with the header (school, learning area, grade, date, time, roll), learning outcomes, key inquiry question, resources, organisation of learning, core competencies, values and PCIs, a timed lesson procedure (introduction, lesson development, conclusion), an extended activity and a reflection section.
 
