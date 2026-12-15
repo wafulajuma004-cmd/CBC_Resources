@@ -28,7 +28,7 @@ More learning areas and terms will be added. Planned: all Junior School learning
 
 ## 2027 calendar used (junior schools)
 
-**Term 1:** 4 Jan – 1 Apr (half-term 19–28 Feb) · **Term 2:** 3 May – 30 Jul (half-term 9–20 Jun) · **Term 3:** 30 Aug – 5 Nov (no half-term; national assessments 1–5 Nov). Each term has a mid-term assessment week and an end-term assessment two weeks before closing.
+**Term 1:** 4 Jan – 1 Apr (half-term 19–28 Feb) · **Term 2:** 3 May – 30 Jul (half-term 9–20 Jun) · **Term 3:** 30 Aug – 5 Nov (no half-term; KPSEA and KJSEA national exams 1–5 Nov). Each term has a mid-term assessment week and an end-term assessment two weeks before closing.
 
 ### Term 1, 2027 at a glance
 
