@@ -9,10 +9,16 @@ Schemes of work and full lesson plans for Kenya's Competency Based Curriculum (C
 | Level | Grade | Learning area | Term | Scheme of work | Lesson plans |
 |---|---|---|---|---|---|
 | Junior School | 7 | Integrated Science | Term 1, 2027 | [PDF](Junior_School/Grade_7/Integrated_Science/Term_1_2027/G7_Integrated_Science_Scheme_of_Work_Term1_2027.pdf) · [Word](Junior_School/Grade_7/Integrated_Science/Term_1_2027/G7_Integrated_Science_Scheme_of_Work_Term1_2027.docx) | [PDF](Junior_School/Grade_7/Integrated_Science/Term_1_2027/G7_Integrated_Science_Lesson_Plans_Term1_2027.pdf) · [Word](Junior_School/Grade_7/Integrated_Science/Term_1_2027/G7_Integrated_Science_Lesson_Plans_Term1_2027.docx) (45 lessons) |
+| Junior School | 7 | Integrated Science | Term 2, 2027 | [PDF](Junior_School/Grade_7/Integrated_Science/Term_2_2027/G7_Integrated_Science_Scheme_of_Work_Term2_2027.pdf) · [Word](Junior_School/Grade_7/Integrated_Science/Term_2_2027/G7_Integrated_Science_Scheme_of_Work_Term2_2027.docx) | [PDF](Junior_School/Grade_7/Integrated_Science/Term_2_2027/G7_Integrated_Science_Lesson_Plans_Term2_2027.pdf) · [Word](Junior_School/Grade_7/Integrated_Science/Term_2_2027/G7_Integrated_Science_Lesson_Plans_Term2_2027.docx) (45 lessons) |
+| Junior School | 7 | Integrated Science | Term 3, 2027 | [PDF](Junior_School/Grade_7/Integrated_Science/Term_3_2027/G7_Integrated_Science_Scheme_of_Work_Term3_2027.pdf) · [Word](Junior_School/Grade_7/Integrated_Science/Term_3_2027/G7_Integrated_Science_Scheme_of_Work_Term3_2027.docx) | [PDF](Junior_School/Grade_7/Integrated_Science/Term_3_2027/G7_Integrated_Science_Lesson_Plans_Term3_2027.pdf) · [Word](Junior_School/Grade_7/Integrated_Science/Term_3_2027/G7_Integrated_Science_Lesson_Plans_Term3_2027.docx) (35 lessons) |
 
 More learning areas and terms will be added. Planned: all Junior School learning areas (Grades 7–9, including CRE and IRE), followed by Primary.
 
-## Term 1, 2027 at a glance (junior schools)
+## 2027 calendar used (junior schools)
+
+**Term 1:** 4 Jan – 1 Apr (half-term 19–28 Feb) · **Term 2:** 3 May – 30 Jul (half-term 9–20 Jun) · **Term 3:** 30 Aug – 5 Nov (no half-term; national assessments 1–5 Nov). Each term has a mid-term assessment week and an end-term assessment two weeks before closing.
+
+### Term 1, 2027 at a glance
 
 | Week | Dates | Use |
 |---|---|---|
